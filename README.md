@@ -10,6 +10,14 @@ I’ve worked on moving Spring Boot services to AWS and automating builds and re
 
 ## Portfolio dashboard
 
+### Featured projects
+
+[![DevOps Release Showcase: Jenkins, Docker and release checks](card-devops.svg)](https://github.com/vinay-veeramallu/devops-release-showcase)
+
+[![Traffic Departure Planner: TensorFlow, baselines and Streamlit](card-traffic.svg)](https://github.com/vinay-veeramallu/i94-departure-planner)
+
+[![AI for Business Portfolio: Seven projects, including SMS spam detection](card-coursework.svg)](https://github.com/vinay-veeramallu/Vinay_AI_For_Business_Portfolio)
+
 ### Featured AI projects · PhD coursework
 
 #### [SMS Spam Detection](https://github.com/vinay-veeramallu/Vinay_AI_For_Business_Portfolio#7-sms-spam-detection-catching-spam-without-hiding-useful-messages)

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 122" width="690" height="122" role="img" aria-labelledby="title description">
+<title id="title">DevOps Release Showcase</title><desc id="description">Jenkins, Docker and release checks</desc>
+<defs><linearGradient id="face" x2="1" y2="0"><stop stop-color="#142438"/><stop offset="1" stop-color="#101a2b"/></linearGradient><linearGradient id="top" x2="0" y2="1"><stop stop-color="#77e1f5"/><stop offset="1" stop-color="#235a70"/></linearGradient></defs>
+<path d="M18 14H674L685 4H29Z" fill="#235a70" stroke="#77e1f5" stroke-opacity=".55"/>
+<path d="M674 14L685 4V101L674 113Z" fill="#235a70"/>
+<path d="M18 113H674L685 101V108L674 120H18Z" fill="#112f40"/>
+<rect x="18" y="14" width="656" height="99" rx="3" fill="url(#face)" stroke="#235a70" stroke-width="1.4"/>
+<rect x="19" y="17" width="3" height="93" rx="1.5" fill="#77e1f5"/>
+<path d="M39 92H108M44 99H101" stroke="#77e1f5" stroke-opacity=".20"/>
+<g stroke="#77e1f5" stroke-width="1.35" stroke-linejoin="round">
+<path d="M45 49L72 35L99 49L72 64Z" fill="url(#top)"/>
+<path d="M45 49V73L72 89V64Z" fill="#235a70"/>
+<path d="M72 64L99 49V73L72 89Z" fill="#112f40"/>
+</g>
+<path d="M54 61l10 6m-10 3 10 6m17-7 9-5m-9 12 9-5" stroke="#77e1f5" stroke-width="1.55" stroke-linecap="round" opacity=".8"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="123" y="39" fill="#77e1f5" font-size="13" letter-spacing="1.7" font-weight="700">01 / DEVOPS</text>
+<text x="123" y="70" fill="#f4f7fc" font-size="27" font-weight="700">DevOps Release Showcase</text>
+<text x="123" y="95" fill="#ced9e8" font-size="16">Jenkins, Docker and release checks</text>
+</g>
+<circle cx="630" cy="65" r="20" fill="#112f40" stroke="#235a70"/>
+<path d="M624 70l12-12m-11 0h11v11" fill="none" stroke="#77e1f5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
