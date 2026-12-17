@@ -2,6 +2,8 @@
 
 **DevOps Engineer | AWS, Kubernetes, Python | PhD student in Technology and AI**
 
+**Start here:** [DevOps Release Showcase](https://github.com/vinay-veeramallu/devops-release-showcase) · [Traffic Departure Planner](https://github.com/vinay-veeramallu/i94-departure-planner)
+
 [Connect with me on LinkedIn](https://www.linkedin.com/in/vinay-v40) · [Browse my AI portfolio](https://github.com/vinay-veeramallu/Vinay_AI_For_Business_Portfolio)
 
 I’ve worked on moving Spring Boot services to AWS and automating builds and releases. I bring the same habits to my machine learning coursework: make the workflow repeatable, test it on unseen data, and look closely at what the model gets wrong.
